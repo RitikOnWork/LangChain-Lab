@@ -101,4 +101,4 @@ MIT License - feel free to use for learning and experimentation.
 
 ## Author
 
-**Ritik Raj** - [ritikraj2186@gmail.com](mailto:ritikraj2186@gmail.com)
+**Ritik Raj** - [LinkedIn](https://www.linkedin.com/in/ritikonwork)
