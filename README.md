@@ -4,12 +4,12 @@ A collection of LangChain experiments and learning exercises exploring various L
 
 ## Overview
 
-This repository contains hands-on experiments with LangChain framework, covering:
-- Basic LLM interactions with multiple providers (OpenAI, Groq, Google Gemini)
-- Chain compositions and prompt engineering
-- Agent frameworks and tool usage
-- Document loading, splitting, and vector stores
-- Retrieval-Augmented Generation (RAG) pipelines
+This repository contains hands-on experiments with the LangChain v1.x framework, covering:
+- Agent creation (`create_agent`) and tool calling
+- Multi-provider LLM integrations (Groq, Google Gemini, OpenAI)
+- Custom `@tool` definitions and message types (`SystemMessage`, `HumanMessage`, `AIMessage`, `ToolMessage`)
+- Structured output using Pydantic, `TypedDict`, and dataclasses
+- Agent middleware (`SummarizationMiddleware` and `HumanInTheLoopMiddleware`)
 
 ## Project Structure
 
@@ -17,8 +17,13 @@ This repository contains hands-on experiments with LangChain framework, covering
 langchain-experiments/
 ├── src/
 │   └── langchain/          # Main package (placeholder)
-├── updatedlangchain/       # Jupyter notebooks with experiments
-│   └── 1-langchainintro.ipynb
+├── updatedlangchain/           # Jupyter notebooks with experiments
+│   ├── 1-langchainintro.ipynb  # Intro to LangChain agents & tool calling
+│   ├── 2-modelintegration.ipynb# OpenAI, Gemini & Groq model integrations
+│   ├── 3-tools.ipynb           # Custom @tool definitions & agent tool usage
+│   ├── 4-messages.ipynb        # System, Human, AI & Tool messages
+│   ├── 5-structuredoutput.ipynb# Pydantic, TypedDict & Dataclass outputs
+│   └── 6-middleware.ipynb      # Summarization & Human-in-the-Loop middleware
 ├── requirements.txt        # Python dependencies
 ├── pyproject.toml          # Project configuration (uv)
 └── uv.lock                 # Locked dependencies
@@ -74,7 +79,7 @@ uv run jupyter lab
 uv run jupyter notebook
 ```
 
-Then open `updatedlangchain/1-langchainintro.ipynb` to explore the experiments.
+Then open any notebook in `updatedlangchain/` (starting with `1-langchainintro.ipynb`) to explore the experiments.
 
 ### Python Scripts
 
